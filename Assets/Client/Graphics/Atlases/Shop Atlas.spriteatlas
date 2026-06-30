@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shop Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: a46b9fc5139a642399b4b06dda4c68ff, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 2e1c8d30441e44277be39ae44aaa5746: 21300000
+    - 466351319d4404112b9d9ae1cfa3e5ca: 21300000
+    - d81f9c93ef6c14d62ba8ec2d0ed227a9: 21300000
+    - 991fde35b399442daa224bed2c7a5930: 21300000
+    - 0e550f35917ba4a14ae02957646458a1: 21300000
+    - 31b23ee5b599f4621ada69235630f3ed: 21300000
+    - 68b50f56809bc4d4da4a8af344a93e92: 21300000
+    - 80dd75a76009e466b9ea19d8958b167d: 21300000
+    - 681b0919b937f462396cfe270fa13e35: 21300000
+    - 5ff0a1aa565174e3cb9e4dd08417c563: 21300000
+    - 4530f1aa72a52474e862ac68e880dcb4: 21300000
+    - 2724ff1cef62c4af6a152a395c6994a6: 21300000
+    - 2252fcfdccf9e42838ed696955068731: 21300000
+    - 9195379f6c8284925a50414ddd6e8db6: 21300000
+    - c6a868dfb05b14a01bbe983701997726: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 2e1c8d30441e44277be39ae44aaa5746, type: 3}
+  - {fileID: 21300000, guid: 466351319d4404112b9d9ae1cfa3e5ca, type: 3}
+  - {fileID: 21300000, guid: d81f9c93ef6c14d62ba8ec2d0ed227a9, type: 3}
+  - {fileID: 21300000, guid: 991fde35b399442daa224bed2c7a5930, type: 3}
+  - {fileID: 21300000, guid: 0e550f35917ba4a14ae02957646458a1, type: 3}
+  - {fileID: 21300000, guid: 31b23ee5b599f4621ada69235630f3ed, type: 3}
+  - {fileID: 21300000, guid: 68b50f56809bc4d4da4a8af344a93e92, type: 3}
+  - {fileID: 21300000, guid: 80dd75a76009e466b9ea19d8958b167d, type: 3}
+  - {fileID: 21300000, guid: 681b0919b937f462396cfe270fa13e35, type: 3}
+  - {fileID: 21300000, guid: 5ff0a1aa565174e3cb9e4dd08417c563, type: 3}
+  - {fileID: 21300000, guid: 4530f1aa72a52474e862ac68e880dcb4, type: 3}
+  - {fileID: 21300000, guid: 2724ff1cef62c4af6a152a395c6994a6, type: 3}
+  - {fileID: 21300000, guid: 2252fcfdccf9e42838ed696955068731, type: 3}
+  - {fileID: 21300000, guid: 9195379f6c8284925a50414ddd6e8db6, type: 3}
+  - {fileID: 21300000, guid: c6a868dfb05b14a01bbe983701997726, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - ProductSale2
+  - ProductSale1
+  - Chest_of_hearts
+  - Wallet_of_diamons
+  - Plus
+  - Chest_of_diamonds
+  - RemovedAds
+  - Circle12
+  - AdsSale2
+  - 3_hearts
+  - bg price spec offer
+  - Wallet_of_hearts
+  - AdsSale1
+  - 3_diamonds
+  - Btn white2
+  m_RenderDataMap: {}
+  m_Tag: Shop Atlas
+  m_IsVariant: 0

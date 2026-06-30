@@ -1,0 +1,219 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Settings Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 965bb7b0d1c2049829e4e4165ef489c8, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 01f25a5044e3a455488086fe9ed84f5a: 21300000
+    - 9e2cd431d699f45b98f22b7c9be19127: 21300000
+    - ad3b76c1d4fb3432ba3a69b373ebd07e: 21300000
+    - 2a1831f1cf303476d816897940487955: 21300000
+    - 3058023235f4e4a59a7579bfa046ef4e: 21300000
+    - 71c1cd82104e94235a289910a770432a: 21300000
+    - 902cf792d7f9b470fbbf37a38005c6e3: 21300000
+    - 0549a992d7d9e4572985846ee1d77710: 21300000
+    - 51c9b0b2116d0467693c0bdd366ff730: 21300000
+    - a12cc7c293133420a9d0d9cf52748df5: 21300000
+    - 128e72535f89b43aca37e483f443b33f: 21300000
+    - df7db6d304c4545ab812d76ed46c523e: 21300000
+    - 83f9dcf3ec2b9461ba5be88fc85dfa3f: 21300000
+    - dd919ff3c95954ce2af5b2a586d2709d: 21300000
+    - 64f938751f18b463cbffdda348d38b04: 21300000
+    - c4af93a5a06264eb688b131f4c044089: 21300000
+    - dae00cf5d588a4f18b1c40adf718c7a8: 21300000
+    - 731bd23602394434e808f4da131d81df: 21300000
+    - 19ca77567fbfb416ab7cc2e6bba6855f: 21300000
+    - b32e32d62e7c649258fa213dba546a27: 21300000
+    - 0fb220e656c354be2b023eb3ea0f0a57: 21300000
+    - 29151d078cc154f9da08dd043f240a8e: 21300000
+    - e1d20c37739bb44229b19b1de7e0e9b9: 21300000
+    - 461431977855e43878bd94292a201b5a: 21300000
+    - f5e56f976e1684ceaacf9760e6640d0f: 21300000
+    - 816066a7c006e453396e59e7a297e8ca: 21300000
+    - 0ca096d7bda7545068b700d1b8af425e: 21300000
+    - 35ffa4e7969b34f93962356bd49aeee9: 21300000
+    - faa5b79846fcf4633ade4cb67061456a: 21300000
+    - dd8b85e875ddd4f8c9d9f9f55acc7b9c: 21300000
+    - a22c5ef8624e244dd98b85f65f06afb7: 21300000
+    - 4977f7d9d3a77416d91be0e39ff6eace: 21300000
+    - f7021d3aa924443ad8e2348f893e7772: 21300000
+    - 00dd67aad1d3f49379893effca8eddaa: 21300000
+    - 42e1edaa3e57b4b02ade96bf484d3074: 21300000
+    - 11d03b2cd33be4562958b873284deb32: 21300000
+    - 65fdaeecb14844a90ba1706582d8e97c: 21300000
+    - 5b17f74d55900425c8e1c7e37049c976: 21300000
+    - dbe62c3eacc28464a9df3a1ef98723dd: 21300000
+    - 85c9604e899bf47c39b776f963e45465: 21300000
+    - fe25ba9edfd5b40f58a4bade48582885: 21300000
+    - a489bf2f587b74213893efc5df895dea: 21300000
+    - 387a717f6f3d34b6695f4d8a0cd04450: 21300000
+    - 3f40119fc103345bcb8d62c96b95282b: 21300000
+    - 2de9bbffd955941dfa6cc3600b0029cb: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 01f25a5044e3a455488086fe9ed84f5a, type: 3}
+  - {fileID: 21300000, guid: 9e2cd431d699f45b98f22b7c9be19127, type: 3}
+  - {fileID: 21300000, guid: ad3b76c1d4fb3432ba3a69b373ebd07e, type: 3}
+  - {fileID: 21300000, guid: 2a1831f1cf303476d816897940487955, type: 3}
+  - {fileID: 21300000, guid: 3058023235f4e4a59a7579bfa046ef4e, type: 3}
+  - {fileID: 21300000, guid: 71c1cd82104e94235a289910a770432a, type: 3}
+  - {fileID: 21300000, guid: 902cf792d7f9b470fbbf37a38005c6e3, type: 3}
+  - {fileID: 21300000, guid: 0549a992d7d9e4572985846ee1d77710, type: 3}
+  - {fileID: 21300000, guid: 51c9b0b2116d0467693c0bdd366ff730, type: 3}
+  - {fileID: 21300000, guid: a12cc7c293133420a9d0d9cf52748df5, type: 3}
+  - {fileID: 21300000, guid: 128e72535f89b43aca37e483f443b33f, type: 3}
+  - {fileID: 21300000, guid: df7db6d304c4545ab812d76ed46c523e, type: 3}
+  - {fileID: 21300000, guid: 83f9dcf3ec2b9461ba5be88fc85dfa3f, type: 3}
+  - {fileID: 21300000, guid: dd919ff3c95954ce2af5b2a586d2709d, type: 3}
+  - {fileID: 21300000, guid: 64f938751f18b463cbffdda348d38b04, type: 3}
+  - {fileID: 21300000, guid: c4af93a5a06264eb688b131f4c044089, type: 3}
+  - {fileID: 21300000, guid: dae00cf5d588a4f18b1c40adf718c7a8, type: 3}
+  - {fileID: 21300000, guid: 731bd23602394434e808f4da131d81df, type: 3}
+  - {fileID: 21300000, guid: 19ca77567fbfb416ab7cc2e6bba6855f, type: 3}
+  - {fileID: 21300000, guid: b32e32d62e7c649258fa213dba546a27, type: 3}
+  - {fileID: 21300000, guid: 0fb220e656c354be2b023eb3ea0f0a57, type: 3}
+  - {fileID: 21300000, guid: 29151d078cc154f9da08dd043f240a8e, type: 3}
+  - {fileID: 21300000, guid: e1d20c37739bb44229b19b1de7e0e9b9, type: 3}
+  - {fileID: 21300000, guid: 461431977855e43878bd94292a201b5a, type: 3}
+  - {fileID: 21300000, guid: f5e56f976e1684ceaacf9760e6640d0f, type: 3}
+  - {fileID: 21300000, guid: 816066a7c006e453396e59e7a297e8ca, type: 3}
+  - {fileID: 21300000, guid: 0ca096d7bda7545068b700d1b8af425e, type: 3}
+  - {fileID: 21300000, guid: 35ffa4e7969b34f93962356bd49aeee9, type: 3}
+  - {fileID: 21300000, guid: faa5b79846fcf4633ade4cb67061456a, type: 3}
+  - {fileID: 21300000, guid: dd8b85e875ddd4f8c9d9f9f55acc7b9c, type: 3}
+  - {fileID: 21300000, guid: a22c5ef8624e244dd98b85f65f06afb7, type: 3}
+  - {fileID: 21300000, guid: 4977f7d9d3a77416d91be0e39ff6eace, type: 3}
+  - {fileID: 21300000, guid: f7021d3aa924443ad8e2348f893e7772, type: 3}
+  - {fileID: 21300000, guid: 00dd67aad1d3f49379893effca8eddaa, type: 3}
+  - {fileID: 21300000, guid: 42e1edaa3e57b4b02ade96bf484d3074, type: 3}
+  - {fileID: 21300000, guid: 11d03b2cd33be4562958b873284deb32, type: 3}
+  - {fileID: 21300000, guid: 65fdaeecb14844a90ba1706582d8e97c, type: 3}
+  - {fileID: 21300000, guid: 5b17f74d55900425c8e1c7e37049c976, type: 3}
+  - {fileID: 21300000, guid: dbe62c3eacc28464a9df3a1ef98723dd, type: 3}
+  - {fileID: 21300000, guid: 85c9604e899bf47c39b776f963e45465, type: 3}
+  - {fileID: 21300000, guid: fe25ba9edfd5b40f58a4bade48582885, type: 3}
+  - {fileID: 21300000, guid: a489bf2f587b74213893efc5df895dea, type: 3}
+  - {fileID: 21300000, guid: 387a717f6f3d34b6695f4d8a0cd04450, type: 3}
+  - {fileID: 21300000, guid: 3f40119fc103345bcb8d62c96b95282b, type: 3}
+  - {fileID: 21300000, guid: 2de9bbffd955941dfa6cc3600b0029cb, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - face1
+  - Flag Pt
+  - Vibration
+  - RemoveAd
+  - face13
+  - Privacy
+  - face9
+  - white_circle_bottom_168
+  - Our games
+  - Arrow
+  - User
+  - Erase
+  - Flag Fr
+  - HowTo Play
+  - Sound
+  - face15
+  - Toggle-1
+  - face10
+  - Language
+  - Buy
+  - rect
+  - Circle24
+  - face11
+  - white_circle_top_168
+  - Flag Es
+  - Flag En
+  - face8
+  - white_circle_right_168
+  - face5
+  - Check
+  - circle48
+  - face14
+  - About
+  - Music
+  - face2
+  - face7
+  - face4
+  - face6
+  - Toggle
+  - white_circle_left_168
+  - arrow16
+  - Contact
+  - Terms
+  - face3
+  - face12
+  m_RenderDataMap: {}
+  m_Tag: Settings Atlas
+  m_IsVariant: 0

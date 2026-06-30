@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Leaderboard Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 041262ea2885340e6a2167762aa87f08, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - afecee606f81b4e5e842668d06890694: 21300000
+    - 69f9a47223e54429cacf81549d4fa58a: 21300000
+    - 54681ab2d2c5b4ffd92559986b7592bb: 21300000
+    - bd80c6e459a0244c197030bd846afcc8: 21300000
+    - 4e03b9364b770497488fff427f75bbbb: 21300000
+    - 6a8148865d5b749e38b2625e74a46fe7: 21300000
+    - cd8fb7472742643a98c6c65e94813321: 21300000
+    - fc59c0b9d803140d2b3c1933767c485d: 21300000
+    - 598e718b3ce87422a893702b720f281d: 21300000
+    - d44aa7ab5587340ee97a9876bd81fa80: 21300000
+    - de0db59cfd0cb4bad98c82021c541726: 21300000
+    - 1717fb0f794674523a9790b2c5dc6276: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: afecee606f81b4e5e842668d06890694, type: 3}
+  - {fileID: 21300000, guid: 69f9a47223e54429cacf81549d4fa58a, type: 3}
+  - {fileID: 21300000, guid: 54681ab2d2c5b4ffd92559986b7592bb, type: 3}
+  - {fileID: 21300000, guid: bd80c6e459a0244c197030bd846afcc8, type: 3}
+  - {fileID: 21300000, guid: 4e03b9364b770497488fff427f75bbbb, type: 3}
+  - {fileID: 21300000, guid: 6a8148865d5b749e38b2625e74a46fe7, type: 3}
+  - {fileID: 21300000, guid: cd8fb7472742643a98c6c65e94813321, type: 3}
+  - {fileID: 21300000, guid: fc59c0b9d803140d2b3c1933767c485d, type: 3}
+  - {fileID: 21300000, guid: 598e718b3ce87422a893702b720f281d, type: 3}
+  - {fileID: 21300000, guid: d44aa7ab5587340ee97a9876bd81fa80, type: 3}
+  - {fileID: 21300000, guid: de0db59cfd0cb4bad98c82021c541726, type: 3}
+  - {fileID: 21300000, guid: 1717fb0f794674523a9790b2c5dc6276, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Star challenge
+  - Triumph bg
+  - Skill arrow
+  - Bg
+  - Bg 1
+  - Info
+  - Tor 20
+  - Skill levels
+  - Dot
+  - Skill levels flower
+  - Triumph stroke
+  - heart vd small
+  m_RenderDataMap: {}
+  m_Tag: Leaderboard Atlas
+  m_IsVariant: 0

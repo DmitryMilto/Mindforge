@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Game Screen Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 49adf85f3c9f441bbb6deb73936ff3d7, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 372eec611ec6a4af49f09dc9dbb2f292: 21300000
+    - db80fdc193aaa4024a103c7962c775dc: 21300000
+    - 99ac6d86d7da848d18c9592c81a0ea29: 21300000
+    - a848c3485245945ebbb30c688269f7cc: 21300000
+    - 0939e9582007d4239902cf8b4c12e933: 21300000
+    - 9ecced88b31a94045a3125f6874857c3: 21300000
+    - c26bc9dbebc974fc4b1b04fa31e4292b: 21300000
+    - 6523fd7cb07f54125be1b9842cb8cd10: 21300000
+    - aa323e2de27f743508ac159d531f1fdb: 21300000
+    - ed595dad173d845d482deed3b51c24e8: 21300000
+    - d7a3e58eedd27447bb6e6c832705d517: 21300000
+    - 3039718fb694249738663fafaf36c35e: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 372eec611ec6a4af49f09dc9dbb2f292, type: 3}
+  - {fileID: 21300000, guid: db80fdc193aaa4024a103c7962c775dc, type: 3}
+  - {fileID: 21300000, guid: 99ac6d86d7da848d18c9592c81a0ea29, type: 3}
+  - {fileID: 21300000, guid: a848c3485245945ebbb30c688269f7cc, type: 3}
+  - {fileID: 21300000, guid: 0939e9582007d4239902cf8b4c12e933, type: 3}
+  - {fileID: 21300000, guid: 9ecced88b31a94045a3125f6874857c3, type: 3}
+  - {fileID: 21300000, guid: c26bc9dbebc974fc4b1b04fa31e4292b, type: 3}
+  - {fileID: 21300000, guid: 6523fd7cb07f54125be1b9842cb8cd10, type: 3}
+  - {fileID: 21300000, guid: aa323e2de27f743508ac159d531f1fdb, type: 3}
+  - {fileID: 21300000, guid: ed595dad173d845d482deed3b51c24e8, type: 3}
+  - {fileID: 21300000, guid: d7a3e58eedd27447bb6e6c832705d517, type: 3}
+  - {fileID: 21300000, guid: 3039718fb694249738663fafaf36c35e, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - booster price
+  - clock border
+  - clock
+  - Timer
+  - big button for fill animation
+  - Heart brocken big
+  - sand
+  - arrow
+  - Hint Voting
+  - Star big
+  - Currency Panel Bg
+  - Hint 50-50
+  m_RenderDataMap: {}
+  m_Tag: Game Screen Atlas
+  m_IsVariant: 0

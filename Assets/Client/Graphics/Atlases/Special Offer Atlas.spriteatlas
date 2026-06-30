@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Special Offer Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 7612afa42859f4324a1aa8bc9c366f78, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 9d798960b9e0c4bf59132aac66dd8391: 21300000
+    - 85186b703dcec437ba2c33acda4dcb1b: 21300000
+    - 8d57da41d2ca94e688bb9ce4d9750f74: 21300000
+    - b8efef03c812e4e958ec1b6d4383702b: 21300000
+    - b228eab3295b54fd399ed6cf3721ebf4: 21300000
+    - b2fc1c0485a814204ad0654f9a5e4fa1: 21300000
+    - 47388d04062884727b370fbe0df688c5: 21300000
+    - 3e323fb4bafd440e7a681b7499e0d76a: 21300000
+    - d90a576500de247c6864a6e5936856e1: 21300000
+    - 46324676388e744488899428b34d252d: 21300000
+    - 169f2f76fc1304eca9da9782de47e93e: 21300000
+    - d24cc3678ba4b42eabb091a71bf7194e: 21300000
+    - cc284fd7e136e44009761581f6f0899d: 21300000
+    - 0d5aca78946f445d3ab3d25ed778a30b: 21300000
+    - 3a93f6e8dbea048198ada5c8bdccb619: 21300000
+    - 5a72dd4a0ab68466394b1da26e198abd: 21300000
+    - 16f2b38a660f44dae9e5538231fe1223: 21300000
+    - a3ed389a0b5054176afde5d7ef8730a6: 21300000
+    - 215fd4fa170194cdeb0c277dc2f9e31e: 21300000
+    - 90c6dd3b1e32141678b55c6ca27c8e85: 21300000
+    - 7bf65b4c7c4254d88bf9bee56235ad43: 21300000
+    - 3d85e95c83e1e4ad2905f754f91470f1: 21300000
+    - 39d528ec57d69498389ed3c937b1816f: 21300000
+    - edbed50dd313042798a6debb01676b68: 21300000
+    - 93fe542d1bc934a85855daacb929dbd8: 21300000
+    - 09c6b25dd77b64d3cafc007ac7fbdf20: 21300000
+    - a4e63a7d031914b2f8e1bd1d17662a38: 21300000
+    - 7a7af64efaece49eb8abc1d7279976f8: 21300000
+    - 624363aeccaf14f48b6bbbecf28605e4: 21300000
+    - 084f2bbee3f8b49d9948005409428287: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 9d798960b9e0c4bf59132aac66dd8391, type: 3}
+  - {fileID: 21300000, guid: 85186b703dcec437ba2c33acda4dcb1b, type: 3}
+  - {fileID: 21300000, guid: 8d57da41d2ca94e688bb9ce4d9750f74, type: 3}
+  - {fileID: 21300000, guid: b8efef03c812e4e958ec1b6d4383702b, type: 3}
+  - {fileID: 21300000, guid: b228eab3295b54fd399ed6cf3721ebf4, type: 3}
+  - {fileID: 21300000, guid: b2fc1c0485a814204ad0654f9a5e4fa1, type: 3}
+  - {fileID: 21300000, guid: 47388d04062884727b370fbe0df688c5, type: 3}
+  - {fileID: 21300000, guid: 3e323fb4bafd440e7a681b7499e0d76a, type: 3}
+  - {fileID: 21300000, guid: d90a576500de247c6864a6e5936856e1, type: 3}
+  - {fileID: 21300000, guid: 46324676388e744488899428b34d252d, type: 3}
+  - {fileID: 21300000, guid: 169f2f76fc1304eca9da9782de47e93e, type: 3}
+  - {fileID: 21300000, guid: d24cc3678ba4b42eabb091a71bf7194e, type: 3}
+  - {fileID: 21300000, guid: cc284fd7e136e44009761581f6f0899d, type: 3}
+  - {fileID: 21300000, guid: 0d5aca78946f445d3ab3d25ed778a30b, type: 3}
+  - {fileID: 21300000, guid: 3a93f6e8dbea048198ada5c8bdccb619, type: 3}
+  - {fileID: 21300000, guid: 5a72dd4a0ab68466394b1da26e198abd, type: 3}
+  - {fileID: 21300000, guid: 16f2b38a660f44dae9e5538231fe1223, type: 3}
+  - {fileID: 21300000, guid: a3ed389a0b5054176afde5d7ef8730a6, type: 3}
+  - {fileID: 21300000, guid: 215fd4fa170194cdeb0c277dc2f9e31e, type: 3}
+  - {fileID: 21300000, guid: 90c6dd3b1e32141678b55c6ca27c8e85, type: 3}
+  - {fileID: 21300000, guid: 7bf65b4c7c4254d88bf9bee56235ad43, type: 3}
+  - {fileID: 21300000, guid: 3d85e95c83e1e4ad2905f754f91470f1, type: 3}
+  - {fileID: 21300000, guid: 39d528ec57d69498389ed3c937b1816f, type: 3}
+  - {fileID: 21300000, guid: edbed50dd313042798a6debb01676b68, type: 3}
+  - {fileID: 21300000, guid: 93fe542d1bc934a85855daacb929dbd8, type: 3}
+  - {fileID: 21300000, guid: 09c6b25dd77b64d3cafc007ac7fbdf20, type: 3}
+  - {fileID: 21300000, guid: a4e63a7d031914b2f8e1bd1d17662a38, type: 3}
+  - {fileID: 21300000, guid: 7a7af64efaece49eb8abc1d7279976f8, type: 3}
+  - {fileID: 21300000, guid: 624363aeccaf14f48b6bbbecf28605e4, type: 3}
+  - {fileID: 21300000, guid: 084f2bbee3f8b49d9948005409428287, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - gift2 shadow
+  - gift2 shadow2
+  - pumpkin
+  - Wallet_of_hearts
+  - offers bg1
+  - Frame 1649680179
+  - flags halloween
+  - gift3 box
+  - gift1 cover
+  - Gift Selector
+  - Rad 24
+  - gift3 shadow2
+  - flags halloween-1
+  - offers bg2
+  - Purple gift with blue ribbon
+  - Brainy offer
+  - gift1 shadow2
+  - gift3 shadow
+  - Flags
+  - gift2 box
+  - gift1 shadow
+  - Purple gift with red ribbon
+  - gift box
+  - gift3 cover
+  - gift2 cover
+  - Chest_of_diamonds
+  - Gem
+  - Chest_of_diamons_big
+  - Heart
+  - confetti2
+  m_RenderDataMap: {}
+  m_Tag: Special Offer Atlas
+  m_IsVariant: 0

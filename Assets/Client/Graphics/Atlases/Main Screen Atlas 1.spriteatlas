@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Main Screen Atlas 1
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: b526a1872851449f0bb7551c697bf581, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 3630b260689ec4a00a1ed63df0d69de4: 21300000
+    - 04747f9097cd8424caa0fd24f74cca11: 21300000
+    - 8c4df6f013c354492829331c45ba1eb4: 21300000
+    - 4c1cf882cf3cd4655bd4ab80d975037e: 21300000
+    - 053b282349e604cf3b76c5b98fcf38ff: 21300000
+    - b4af1353708604f4c94a0830c93bec4d: 21300000
+    - e5f5b063264c8470698c5006a694bcb5: 21300000
+    - a647e073cb4ef4bf7aea5804e3ffed69: 21300000
+    - 633d8af3710f14c37a49f2ced0070ddb: 21300000
+    - 26565cf3dc3a04b8e91952d53c1cf9e1: 21300000
+    - e2295c94f050e45848d96b851a4903c6: 21300000
+    - 8c18b815caf644c7180524268b1c3356: 21300000
+    - 916748d5f38a3453da808703988e54b9: 21300000
+    - fa95ea06d76ec420e8ec1b09176565a5: 21300000
+    - b0f23d080e50c4fe196d75cf2352b989: 21300000
+    - d2871bc892d2846c7b5d998ffb2574c2: 21300000
+    - 42746a09988594839a73789d3898369e: 21300000
+    - 98e5b369706154d33b27c8db8b13e461: 21300000
+    - a8518cd95a9c04144b1b0c4472f37b0c: 21300000
+    - b1ea530a9b9384dc6b315b9328304c40: 21300000
+    - 3b20dc2b0630b45b3b3dbda6b5e47f46: 21300000
+    - 363dab8bfc2b44b43b6f8851e8f3daf6: 21300000
+    - 39a1034ce30d64e86a3fcb3efa1b2dae: 21300000
+    - deb1c24d69b1d4f2b8f64efa6b4134f5: 21300000
+    - 9d123efddce8b4fd6b0a49fbaa994798: 21300000
+    - 189f92bea108e4145bc6860f5a71c9ab: 21300000
+    - 99d95d5f36e254f0ca72964959817816: 21300000
+    - beb539bfebe8c4977be7e0f68bc6ab19: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 3630b260689ec4a00a1ed63df0d69de4, type: 3}
+  - {fileID: 21300000, guid: 04747f9097cd8424caa0fd24f74cca11, type: 3}
+  - {fileID: 21300000, guid: 8c4df6f013c354492829331c45ba1eb4, type: 3}
+  - {fileID: 21300000, guid: 4c1cf882cf3cd4655bd4ab80d975037e, type: 3}
+  - {fileID: 21300000, guid: 053b282349e604cf3b76c5b98fcf38ff, type: 3}
+  - {fileID: 21300000, guid: b4af1353708604f4c94a0830c93bec4d, type: 3}
+  - {fileID: 21300000, guid: e5f5b063264c8470698c5006a694bcb5, type: 3}
+  - {fileID: 21300000, guid: a647e073cb4ef4bf7aea5804e3ffed69, type: 3}
+  - {fileID: 21300000, guid: 633d8af3710f14c37a49f2ced0070ddb, type: 3}
+  - {fileID: 21300000, guid: 26565cf3dc3a04b8e91952d53c1cf9e1, type: 3}
+  - {fileID: 21300000, guid: e2295c94f050e45848d96b851a4903c6, type: 3}
+  - {fileID: 21300000, guid: 8c18b815caf644c7180524268b1c3356, type: 3}
+  - {fileID: 21300000, guid: 916748d5f38a3453da808703988e54b9, type: 3}
+  - {fileID: 21300000, guid: fa95ea06d76ec420e8ec1b09176565a5, type: 3}
+  - {fileID: 21300000, guid: b0f23d080e50c4fe196d75cf2352b989, type: 3}
+  - {fileID: 21300000, guid: d2871bc892d2846c7b5d998ffb2574c2, type: 3}
+  - {fileID: 21300000, guid: 42746a09988594839a73789d3898369e, type: 3}
+  - {fileID: 21300000, guid: 98e5b369706154d33b27c8db8b13e461, type: 3}
+  - {fileID: 21300000, guid: a8518cd95a9c04144b1b0c4472f37b0c, type: 3}
+  - {fileID: 21300000, guid: b1ea530a9b9384dc6b315b9328304c40, type: 3}
+  - {fileID: 21300000, guid: 3b20dc2b0630b45b3b3dbda6b5e47f46, type: 3}
+  - {fileID: 21300000, guid: 363dab8bfc2b44b43b6f8851e8f3daf6, type: 3}
+  - {fileID: 21300000, guid: 39a1034ce30d64e86a3fcb3efa1b2dae, type: 3}
+  - {fileID: 21300000, guid: deb1c24d69b1d4f2b8f64efa6b4134f5, type: 3}
+  - {fileID: 21300000, guid: 9d123efddce8b4fd6b0a49fbaa994798, type: 3}
+  - {fileID: 21300000, guid: 189f92bea108e4145bc6860f5a71c9ab, type: 3}
+  - {fileID: 21300000, guid: 99d95d5f36e254f0ca72964959817816, type: 3}
+  - {fileID: 21300000, guid: beb539bfebe8c4977be7e0f68bc6ab19, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Msg Bg2
+  - Gift small
+  - Lock
+  - journey clock arrow
+  - purple gift
+  - Rectangle 19955813
+  - NoAds
+  - Cup
+  - blick-4
+  - bg free friday
+  - NoAds Cn
+  - Line 4
+  - NoAds Fr
+  - blick-1
+  - blick
+  - journey clock
+  - ProgressBg
+  - Brainy on main
+  - Gift small 1
+  - main pic
+  - blick-2
+  - Rectangle 2429
+  - blick-3
+  - Challenge
+  - Level Progress
+  - Progress
+  - Brainy on main halloween
+  - spider
+  m_RenderDataMap: {}
+  m_Tag: Main Screen Atlas 1
+  m_IsVariant: 0

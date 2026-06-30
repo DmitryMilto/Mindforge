@@ -1,0 +1,17 @@
+[submodule "Assets/Severex"]
+	path = Assets/Severex
+	url = git@gitlab.severex.io:severex/unity_modules.git
+	branch = SeverexProjects/trivia
+[submodule "Assets/SeverexJourney"]
+	path = Assets/SeverexJourney
+	url = git@gitlab.severex.io:severex/unity-jorney.git
+	branch = main
+[submodule "Assets/SeverexAds"]
+	path = Assets/SeverexAds
+	url = git@gitlab.severex.io:severex/unity-ads.git
+[submodule "Assets/3rdPartySdks"]
+	path = Assets/3rdPartySdks
+	url = git@gitlab.severex.io:severex/3rd_party_sdks.git
+[submodule "Assets/SeverexLifeOps"]
+	path = Assets/SeverexLifeOps
+	url = git@gitlab.severex.io:severex/unity_lifeops_template.git

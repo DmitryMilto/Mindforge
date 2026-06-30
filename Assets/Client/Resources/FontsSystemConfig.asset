@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8be8bb8a7c224d358e34e9e7f3268843, type: 3}
+  m_Name: FontsSystemConfig
+  m_EditorClassIdentifier: 
+  _defaultFonts:
+  - PingFang
+  - NotoSansCJK
+  - DroidSansFallback
+  _isLoadAllFonts: 1
+  _fontAssets:
+  - {fileID: 11400000, guid: 7c0382022d52b4a388edb210c87c9311, type: 2}
+  - {fileID: 11400000, guid: 5ebcaa4a924734d5f82fa229146f6151, type: 2}
+  - {fileID: 11400000, guid: 4ce71920b1f6e4d7ba43cf1391fa238a, type: 2}
+  - {fileID: 11400000, guid: af015d4bd33524ed89ed29b368925323, type: 2}
+  - {fileID: 11400000, guid: 93ce1090c18b1457ebd2e50ea48f7fe3, type: 2}
+  _fontsForLanguages:
+    m_keys: 0600000028000000290000001600000017000000
+    m_values:
+    - Fonts:
+      - PingFang
+      - NotoSansCJK
+      - DroidSansFallback
+    - Fonts:
+      - PingFang
+      - NotoSansCJK
+      - DroidSansFallback
+    - Fonts:
+      - PingFang
+      - NotoSansCJK
+      - DroidSansFallback
+    - Fonts:
+      - HiraginoSans
+      - PingFang
+      - NotoSansCJK
+      - DroidSansFallback
+    - Fonts:
+      - AppleSDGothicNeo
+      - PingFang
+      - NotoSansCJK
+      - DroidSansFallback

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90357d860bbf745dbae8510f6c728209, type: 3}
+  m_Name: ScriptablePaths
+  m_EditorClassIdentifier: 
+  _serversFileName: ser.dat
+  _progressSavePath: p
+  _progressSaveFilename: p.dat
+  _progressQuizSavePath: qp
+  _progressQuizSaveFilename: qp.dat
+  _progressDailySavePath: dp
+  _progressDailySaveFilename: dp.dat
+  _progressJourneySavePath: jp
+  _progressJourneySaveFilename: jp.dat
+  _journeyImagesSavePath: jimages
+  _journeyImagesSaveFilename: jimg_{0}.dat
+  _categoriesPath: c
+  _quizPath: q
+  _dailyPath: d
+  _categoriesGroupsPath: g
+  _categorieFilename: c.dat
+  _categoryPreviewFilenameTemplate: t_{0}.dat
+  _categoryPreviewBigFilenameTemplate: tb_{0}.dat
+  _questionPreviewFilenameTemplate: q_{0}.dat
+  _leaderboardFilename: l.dat
+  _questionsFilenameTemplate: qs_{0}.dat
+  _quizLevelFilenameTemplate: ql_{0}.dat
+  _serverDefaultUrls:
+  - https://trivia.word-puzzles.com
+  _serverDefaultApi: db
+  _serverTestApi: db_test
+  _serversPath: servers
+  _metaSuburl: meta
+  _serverCategoryNames: get-category-names
+  _serverCategoryPath: new-content-categorygroup
+  _serverDailyPath: dailygroup
+  _serverDailyImagePath: dailygroup-file
+  _serverCategoryPreviewTemplatePath: categories.categories.{0}.icon.file
+  _serverCategoryPreviewBigTemplatePath: categories.categories.{0}.bigIcon.file
+  _serverLevelPathTemplate: '{0}/{1}?start={2}&expectedStart={3}&limit={4}'
+  _serverQuestionPreviewPathTemplate: questions.questions.{0}.img.file
+  _serverBattleQuestionsTemplate: ?count={0}&withPriority={1}&start={2}&end={3}
+  _serverBattleTemplate: battle-quiz
+  _serverQuizQuestionsTemplate: ?start={0}&expectedStart={1}&limit={2}
+  _serverQuizTemplate: new-content-quiz
+  _serverQuizTemplateLastIndex: last-quiz-index
+  _serverQuestionsCategoriesTemplate: levels-in-categories
+  _serverClassicLevelTemplateLastIndex: last-category-index

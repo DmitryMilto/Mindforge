@@ -1,0 +1,44 @@
+-keep class com.severex.** { *; }
+-keep class io.severex.** { *; }
+-keep class com.unity.androidnotifications.** { *; }
+-keep class net.gree.unitywebview.** { *; }
+# Google
+-keep class com.google.android.play.core.review.** { *; }
+# Firebase
+-keep class com.google.android.play.core.assetpacks.** { *; }
+-keep class com.google.android.gms.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class com.google.firebase.messaging.** { *; }
+-keep class com.google.firebase.iid.** { *; }
+# Adjust
+-keep public class com.adjust.sdk.** { *; }
+-keep class com.adjust.sdk.DeviceInfo**
+-keepclassmembers class com.adjust.sdk.DeviceInfo** {*;}
+-keep class com.google.android.gms.common.ConnectionResult {
+    int SUCCESS;
+}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient {
+    com.google.android.gms.ads.identifier.AdvertisingIdClient$Info getAdvertisingIdInfo(android.content.Context);
+}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient$Info {
+    java.lang.String getId();
+    boolean isLimitAdTrackingEnabled();
+}
+-keep public class com.android.installreferrer.** { *; }
+-keep public class com.adjust.sdk.sig.KeystoreHelper$UnsupportedApiException.** { *; }
+-keep public class com.adjust.sdk.sig.Util.** { *; }
+# UMP
+-keep class com.google.android.ump.** { *; }
+-keep class com.google.unity.ump.** { *; }
+-keep public class com.google.ads.**{ public *; }
+-keepattributes *Annotation*
+
+# Facebook
+-keep class com.facebook.** { *; }
+
+# Ads
+-keep class com.bytedance.sdk.** { *; }
+
+# Qonversion
+-keep class com.qonversion.** { *; }
+-keep class com.fasterxml.jackson.core.type.TypeReference { *; }

@@ -1,0 +1,395 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59e8e669d80e5442ea236c75682fbb7c, type: 3}
+  m_Name: BattleConfig
+  m_EditorClassIdentifier: 
+  _leaderboardNames: {fileID: 11400000, guid: 06f6cb54912d249bf8590ec5d7ec7681, type: 2}
+  _avatarPresets:
+  - Faces:
+    - {fileID: 21300000, guid: 01f25a5044e3a455488086fe9ed84f5a, type: 3}
+    - {fileID: 21300000, guid: 5b17f74d55900425c8e1c7e37049c976, type: 3}
+    - {fileID: 21300000, guid: e1d20c37739bb44229b19b1de7e0e9b9, type: 3}
+    BodyColor: {r: 1, g: 0.72156864, b: 0, a: 1}
+    Id: 0
+  - Faces:
+    - {fileID: 21300000, guid: 42e1edaa3e57b4b02ade96bf484d3074, type: 3}
+    - {fileID: 21300000, guid: 11d03b2cd33be4562958b873284deb32, type: 3}
+    - {fileID: 21300000, guid: 2de9bbffd955941dfa6cc3600b0029cb, type: 3}
+    BodyColor: {r: 1, g: 0.36078432, b: 0.6666667, a: 1}
+    Id: 1
+  - Faces:
+    - {fileID: 21300000, guid: 3f40119fc103345bcb8d62c96b95282b, type: 3}
+    - {fileID: 21300000, guid: 0ca096d7bda7545068b700d1b8af425e, type: 3}
+    - {fileID: 21300000, guid: 3058023235f4e4a59a7579bfa046ef4e, type: 3}
+    BodyColor: {r: 0.69803923, g: 0.36078432, b: 0.972549, a: 1}
+    Id: 2
+  - Faces:
+    - {fileID: 21300000, guid: 65fdaeecb14844a90ba1706582d8e97c, type: 3}
+    - {fileID: 21300000, guid: 902cf792d7f9b470fbbf37a38005c6e3, type: 3}
+    - {fileID: 21300000, guid: 4977f7d9d3a77416d91be0e39ff6eace, type: 3}
+    BodyColor: {r: 0.12156863, g: 0.70980394, b: 1, a: 1}
+    Id: 3
+  - Faces:
+    - {fileID: 21300000, guid: faa5b79846fcf4633ade4cb67061456a, type: 3}
+    - {fileID: 21300000, guid: 731bd23602394434e808f4da131d81df, type: 3}
+    - {fileID: 21300000, guid: c4af93a5a06264eb688b131f4c044089, type: 3}
+    BodyColor: {r: 0, g: 0.83137256, b: 0.7529412, a: 1}
+    Id: 4
+  _names:
+  - Farlielo
+  - Oniferwe
+  - Nathiall
+  - Cereldsa
+  - Juni
+  - Gwylan
+  - Egar
+  - Geranand
+  - Ittony
+  - Keer
+  - Frey
+  - Huslu
+  - Kend
+  - Uphemb
+  - Esiaham
+  - Hurs
+  - Rati
+  - Moreller
+  - Pinalin
+  - Ille
+  - Bbyaakov
+  - Belita
+  - Zamortia
+  - Quillass
+  - Ballian
+  - Lave
+  - Xari
+  - Ximon
+  - Seymo
+  - Chayn
+  - Wenand
+  - Pucienci
+  - Xter
+  - Rion
+  - Forenne
+  - Paddis
+  - Hwait
+  - Liseli
+  - Petul
+  - Kalexiss
+  - Selancey
+  - Aneena
+  - Sebiller
+  - Edra
+  - Zaynet
+  - Omeronn
+  - Henayann
+  - Belvin
+  - Fferr
+  - Ganalden
+  - Yeishaw
+  - Teritt
+  - Baduard
+  - Ferrett
+  - Danayas
+  - Umin
+  - Nnonaven
+  - Kento
+  - Lossayan
+  - Maddi
+  - Jenn
+  - Kkia
+  - Josuel
+  - Lanigold
+  - Cerekh
+  - Epakuj
+  - Ucin
+  - Xarly
+  - Mintyne
+  - Danettan
+  - Zaren
+  - Gini
+  - Sugala
+  - Pieral
+  - Petulin
+  - Tracent
+  - Anitany
+  - Derenaza
+  - Deluperr
+  - Zarist
+  - Gier
+  - Pab
+  - Gizina
+  - Wlyn
+  - Vann
+  - Fferr
+  - Yer
+  - Tiero
+  - Uelec
+  - Atokinf
+  - Selian
+  - Bellen
+  - Hur
+  - Ustin
+  - Kur
+  - Vita
+  - Var
+  - Ako
+  - Ixter
+  - Ddy
+  - Owel
+  - Lmance
+  - Uenee
+  - Leenan
+  - Eria
+  - Iaine
+  - Panya
+  - Hri
+  - Qabil
+  - Ylani
+  - Pruda
+  - Ilondr
+  - Cianna
+  - Uland
+  - Qeral
+  - Tali
+  - Visol
+  - Quasa
+  - Bro
+  - Wenato
+  - Cas
+  - Tad
+  - Avon
+  - Pphi
+  - Lam
+  - Queen
+  - Rand
+  - Quin
+  - Patr
+  - Morro
+  - 'Herman '
+  - 'Patrick '
+  - 'Timothy '
+  - 'Shane '
+  - 'Ernest '
+  - 'Larry '
+  - 'James '
+  - 'Richard '
+  - 'Clinton '
+  - 'Andrew '
+  - 'Manuel '
+  - 'William '
+  - 'James '
+  - 'Nelson '
+  - 'Michael '
+  - 'Robert '
+  - 'Roger '
+  - 'Kenneth '
+  - 'Chris '
+  - 'Jason '
+  - 'Maurice '
+  - 'Darryl '
+  - 'Hector '
+  - Harry
+  - 'Gregory '
+  - 'George '
+  - Olson
+  - 'Bernice '
+  - 'Carolyn '
+  - 'Teresa '
+  - Baker
+  - 'Marsha '
+  - 'Peggy '
+  - 'Tonya '
+  - 'Marlene '
+  - 'Melinda '
+  - 'Robin '
+  - 'Leslie '
+  - 'Kathryn '
+  - 'Angela '
+  - 'Juanita '
+  - 'Ida '
+  - 'Ruby '
+  - 'Barbara '
+  - 'Diane '
+  - 'Tamara '
+  - 'Brenda '
+  - 'Lynn '
+  - 'Karen '
+  - 'Bertha '
+  - 'Donna '
+  - 'Yvonne '
+  - 'Ruth '
+  - 'Donna '
+  - 'Alice '
+  - 'Donna '
+  - 'Edna '
+  - 'Wilma '
+  - 'Pamela '
+  - 'Heather '
+  - Bonnie
+  - 'Helen '
+  - 'Darlene '
+  - 'Tina '
+  - Brenda M
+  - Remeon
+  - Vivemi
+  - Anonat
+  - Varterr
+  - Taral
+  - Sakujia
+  - Amarana
+  - Dolaphi
+  - Neikeul
+  - Nana
+  - Pangstop
+  - Alma
+  - Bear
+  - Maria
+  - Ssandren
+  - Iell
+  - Phnea
+  - Keij
+  - Valis
+  - Betheo
+  - Kader
+  - Janey
+  - Mahalli
+  - Queenar
+  - Qwarrie
+  - Python
+  - Arnold
+  - Rabbit
+  - Ganyina
+  - Chari
+  - Geraff
+  - Agnes
+  - Raccoon
+  - Oliwier
+  - Blacked
+  - Rhino
+  - Squirrel
+  - Lennon
+  - Tiger
+  - Encented
+  - Hamish
+  - Turtle
+  - LimeTary
+  - Wolf
+  - Kelly
+  - Wombat
+  - SnowDina
+  - McCo
+  - Evie
+  - Beatrix
+  - Amelie
+  - Coverst
+  - Sylvia
+  - Unaa
+  - Drac
+  - Istana
+  - Seghen
+  - Zoham
+  - Kins
+  - Hele
+  - Simm
+  _botStateBorderSprites:
+  - Key: 1
+    Value: {fileID: 21300000, guid: de2f798ef46f5418a9baf0ba078b1918, type: 3}
+  - Key: 2
+    Value: {fileID: 21300000, guid: de2f798ef46f5418a9baf0ba078b1918, type: 3}
+  - Key: 3
+    Value: {fileID: 21300000, guid: b16fd9d120b344782895e2fb1e4516e3, type: 3}
+  - Key: 4
+    Value: {fileID: 21300000, guid: de2f798ef46f5418a9baf0ba078b1918, type: 3}
+  _botStateIconSprites:
+  - Key: 1
+    Value: {fileID: 21300000, guid: e070e138b8e9e40dda2680962eb6939e, type: 3}
+  - Key: 2
+    Value: {fileID: 21300000, guid: e070e138b8e9e40dda2680962eb6939e, type: 3}
+  - Key: 3
+    Value: {fileID: 21300000, guid: feaa7669f1b35464d93cbd9baceff1c9, type: 3}
+  - Key: 4
+    Value: {fileID: 21300000, guid: 0c0f9748c9470489baf6968a4af4e3de, type: 3}
+  _botStateBgColors:
+  - Key: 1
+    Value: {r: 1, g: 0.627451, b: 0, a: 1}
+  - Key: 2
+    Value: {r: 0.15294118, g: 0.7882353, b: 0.29411766, a: 1}
+  - Key: 4
+    Value: {r: 0.15294118, g: 0.7882353, b: 0.29411766, a: 1}
+  _showStatePlayerViewAnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.5645448
+      outSlope: 0.5645448
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.06734456
+    - serializedVersion: 3
+      time: 4.5
+      value: 1
+      inSlope: 0.32251975
+      outSlope: 0.32251975
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.05152765
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _hideStatePlayerViewAnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.29579675
+      outSlope: 0.29579675
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.05479506
+    - serializedVersion: 3
+      time: 3.5
+      value: 0
+      inSlope: 0.5997623
+      outSlope: 0.5997623
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.097187996
+    - serializedVersion: 3
+      time: 4.5
+      value: 1
+      inSlope: -0.00000088303653
+      outSlope: -0.00000088303653
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.13499928
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  MaxSymbolsCount: 8

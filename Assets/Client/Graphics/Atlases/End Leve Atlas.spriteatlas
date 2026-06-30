@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: End Leve Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: bc6be5c23e30341d68fa1c196e1bd730, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 2bf1e2501b1f04e9fabd3bc8358b8bb0: 21300000
+    - 65cd1c80f1b67432aad9eb9cae72ed1c: 21300000
+    - d7c07ed0a6fdd4a79a285c89fc2f54f0: 21300000
+    - bfaa767144d3c4741adb2d196920e15d: 21300000
+    - f7be6e139843e424281f8f32710895d8: 21300000
+    - 9810a08395cb14c36938636833efd677: 21300000
+    - 8468d474a1e0a42499267bc9eb90fd78: 21300000
+    - 0ba83875d44b24b5aad73be35a8f3560: 21300000
+    - 964d4e46acbc74fc8840c35c50fcb1dd: 21300000
+    - f1b80766c3dd5496aa03f9733499745d: 21300000
+    - bef19cb952b9d4bd890a5503ded09df9: 21300000
+    - 2365abc97fda24e58a90691063658d50: 21300000
+    - 7ea2fbdaa106240e8a9497ea2058b114: 21300000
+    - 4303b00c21daa42ac85ba6bc9da90731: 21300000
+    - cb9b141cf90b749a5a7b4f92599861c7: 21300000
+    - b6ada3ee60eea4f4d9d023ab2c332623: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 2bf1e2501b1f04e9fabd3bc8358b8bb0, type: 3}
+  - {fileID: 21300000, guid: 65cd1c80f1b67432aad9eb9cae72ed1c, type: 3}
+  - {fileID: 21300000, guid: d7c07ed0a6fdd4a79a285c89fc2f54f0, type: 3}
+  - {fileID: 21300000, guid: bfaa767144d3c4741adb2d196920e15d, type: 3}
+  - {fileID: 21300000, guid: f7be6e139843e424281f8f32710895d8, type: 3}
+  - {fileID: 21300000, guid: 9810a08395cb14c36938636833efd677, type: 3}
+  - {fileID: 21300000, guid: 8468d474a1e0a42499267bc9eb90fd78, type: 3}
+  - {fileID: 21300000, guid: 0ba83875d44b24b5aad73be35a8f3560, type: 3}
+  - {fileID: 21300000, guid: 964d4e46acbc74fc8840c35c50fcb1dd, type: 3}
+  - {fileID: 21300000, guid: f1b80766c3dd5496aa03f9733499745d, type: 3}
+  - {fileID: 21300000, guid: bef19cb952b9d4bd890a5503ded09df9, type: 3}
+  - {fileID: 21300000, guid: 2365abc97fda24e58a90691063658d50, type: 3}
+  - {fileID: 21300000, guid: 7ea2fbdaa106240e8a9497ea2058b114, type: 3}
+  - {fileID: 21300000, guid: 4303b00c21daa42ac85ba6bc9da90731, type: 3}
+  - {fileID: 21300000, guid: cb9b141cf90b749a5a7b4f92599861c7, type: 3}
+  - {fileID: 21300000, guid: b6ada3ee60eea4f4d9d023ab2c332623, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Shadow
+  - Vector_1_x2
+  - pumpkins win
+  - Frame 1649680162
+  - confettix2
+  - Cover
+  - Frame 1649680161
+  - Stroke
+  - Box
+  - Shadow2
+  - Heart big
+  - Brainy congrats 1
+  - confetti_1_x2
+  - Vector_x2
+  - Star challenge
+  - Gem big
+  m_RenderDataMap: {}
+  m_Tag: End Leve Atlas
+  m_IsVariant: 0

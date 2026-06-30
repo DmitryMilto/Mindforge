@@ -1,0 +1,204 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: End Question Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 65
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 84b10f913dc894052b68a0fc467c4dca, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - df2e4f20a7e8e43b48685b74c184693b: 21300000
+    - f9086470ea0b34a98936a452b05ef6a0: 21300000
+    - 3e8f7e7043fba49ba8ad8d927640dbe4: 21300000
+    - 1f7430b0fdfcc493c8e35fa7795e1012: 21300000
+    - ffcc1bf0cbb3b418ab177a7a8789c7a1: 21300000
+    - 36d0c22157b544c048494ec8e778ad35: 21300000
+    - 13e9cd51604504880895d49a5c0c7872: 21300000
+    - 102602711f6a54c31b52462ea5fe5146: 21300000
+    - 4e7aa08103ec1498ca5772519844b7ee: 21300000
+    - 36034be3ea578453fb8feca1e1f755d5: 21300000
+    - 4bf715f4ddd7a4d678edb1b6a1c607e2: 21300000
+    - 9dd6d7d5843cf4ec39c3c30db6b2ca09: 21300000
+    - 3a0b3bd5fcedb478094f67a8591889fe: 21300000
+    - 8698b906a903c4504b98591029a1ff47: 21300000
+    - 741f4046d4d3e41a0878b3d42970a363: 21300000
+    - b7d00076eb52c4485a3cf399bc35816d: 21300000
+    - 65cfa8965e62b4a81afd07f5b5b7a556: 21300000
+    - 2b1c4ef638cd64c58bd3b71caa8e2e55: 21300000
+    - e7087747ee0ef4762bd9f6a7146695c3: 21300000
+    - a5115138f54614ea9bd5ab0f2239131b: 21300000
+    - 00832c48e101843b99c9243631e7fe5c: 21300000
+    - 19db82e8efbae4f34a9cc282755db017: 21300000
+    - 32dddb39a79e3456ea10aa18c0dec1e3: 21300000
+    - 4defb00a80e9948b3a7deb93a0750c82: 21300000
+    - bb15270a5920c4f2da55a934ccf1bd51: 21300000
+    - 27986f7ac1aab44fd863ec4577fa2f76: 21300000
+    - d0105aca08ab741c0a3e3d63e9b56b67: 21300000
+    - b8a309da834b44807a21575b3838efce: 21300000
+    - f6e4290bc1e3d42cb99f0aed185349a8: 21300000
+    - 2bd72beb3b41e4ff694b9e0a78d2ac24: 21300000
+    - 0618834ca61294c019429b38c45ccb61: 21300000
+    - 52f12b5c897b14c08bd3139802b84d46: 21300000
+    - 9c9221bc7de704b57ab7e7f6806ccfe8: 21300000
+    - 6574ab1d567894de4a50d9793fd355a0: 21300000
+    - 2ae3af2deba684dc6b0aeb190bd68a67: 21300000
+    - 327a156d6937a4fe48e8f620f8d62fd2: 21300000
+    - 3a94388dc637740a7b6039648319bf64: 21300000
+    - 9226a76e3ddc24a569b286e373bbc7ef: 21300000
+    - 7b7d99ce7214f4eec84f15f5934c87a5: 21300000
+    - 9c7f6cef360094e1ea4c60e0a2ed4942: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: df2e4f20a7e8e43b48685b74c184693b, type: 3}
+  - {fileID: 21300000, guid: f9086470ea0b34a98936a452b05ef6a0, type: 3}
+  - {fileID: 21300000, guid: 3e8f7e7043fba49ba8ad8d927640dbe4, type: 3}
+  - {fileID: 21300000, guid: 1f7430b0fdfcc493c8e35fa7795e1012, type: 3}
+  - {fileID: 21300000, guid: ffcc1bf0cbb3b418ab177a7a8789c7a1, type: 3}
+  - {fileID: 21300000, guid: 36d0c22157b544c048494ec8e778ad35, type: 3}
+  - {fileID: 21300000, guid: 13e9cd51604504880895d49a5c0c7872, type: 3}
+  - {fileID: 21300000, guid: 102602711f6a54c31b52462ea5fe5146, type: 3}
+  - {fileID: 21300000, guid: 4e7aa08103ec1498ca5772519844b7ee, type: 3}
+  - {fileID: 21300000, guid: 36034be3ea578453fb8feca1e1f755d5, type: 3}
+  - {fileID: 21300000, guid: 4bf715f4ddd7a4d678edb1b6a1c607e2, type: 3}
+  - {fileID: 21300000, guid: 9dd6d7d5843cf4ec39c3c30db6b2ca09, type: 3}
+  - {fileID: 21300000, guid: 3a0b3bd5fcedb478094f67a8591889fe, type: 3}
+  - {fileID: 21300000, guid: 8698b906a903c4504b98591029a1ff47, type: 3}
+  - {fileID: 21300000, guid: 741f4046d4d3e41a0878b3d42970a363, type: 3}
+  - {fileID: 21300000, guid: b7d00076eb52c4485a3cf399bc35816d, type: 3}
+  - {fileID: 21300000, guid: 65cfa8965e62b4a81afd07f5b5b7a556, type: 3}
+  - {fileID: 21300000, guid: 2b1c4ef638cd64c58bd3b71caa8e2e55, type: 3}
+  - {fileID: 21300000, guid: e7087747ee0ef4762bd9f6a7146695c3, type: 3}
+  - {fileID: 21300000, guid: a5115138f54614ea9bd5ab0f2239131b, type: 3}
+  - {fileID: 21300000, guid: 00832c48e101843b99c9243631e7fe5c, type: 3}
+  - {fileID: 21300000, guid: 19db82e8efbae4f34a9cc282755db017, type: 3}
+  - {fileID: 21300000, guid: 32dddb39a79e3456ea10aa18c0dec1e3, type: 3}
+  - {fileID: 21300000, guid: 4defb00a80e9948b3a7deb93a0750c82, type: 3}
+  - {fileID: 21300000, guid: bb15270a5920c4f2da55a934ccf1bd51, type: 3}
+  - {fileID: 21300000, guid: 27986f7ac1aab44fd863ec4577fa2f76, type: 3}
+  - {fileID: 21300000, guid: d0105aca08ab741c0a3e3d63e9b56b67, type: 3}
+  - {fileID: 21300000, guid: b8a309da834b44807a21575b3838efce, type: 3}
+  - {fileID: 21300000, guid: f6e4290bc1e3d42cb99f0aed185349a8, type: 3}
+  - {fileID: 21300000, guid: 2bd72beb3b41e4ff694b9e0a78d2ac24, type: 3}
+  - {fileID: 21300000, guid: 0618834ca61294c019429b38c45ccb61, type: 3}
+  - {fileID: 21300000, guid: 52f12b5c897b14c08bd3139802b84d46, type: 3}
+  - {fileID: 21300000, guid: 9c9221bc7de704b57ab7e7f6806ccfe8, type: 3}
+  - {fileID: 21300000, guid: 6574ab1d567894de4a50d9793fd355a0, type: 3}
+  - {fileID: 21300000, guid: 2ae3af2deba684dc6b0aeb190bd68a67, type: 3}
+  - {fileID: 21300000, guid: 327a156d6937a4fe48e8f620f8d62fd2, type: 3}
+  - {fileID: 21300000, guid: 3a94388dc637740a7b6039648319bf64, type: 3}
+  - {fileID: 21300000, guid: 9226a76e3ddc24a569b286e373bbc7ef, type: 3}
+  - {fileID: 21300000, guid: 7b7d99ce7214f4eec84f15f5934c87a5, type: 3}
+  - {fileID: 21300000, guid: 9c7f6cef360094e1ea4c60e0a2ed4942, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - br cap small
+  - br eye1 open small
+  - br is flying small
+  - br leg1 small
+  - br arm3 small
+  - br shadow1 big
+  - bg gogogo small
+  - br eye1 big open
+  - br body1 big
+  - br mouth1 small
+  - br arm2 small
+  - br drops1 small
+  - Scroll gradient
+  - br mouth2 small
+  - br foot small
+  - Br eye1 closed small
+  - br clouds mask small
+  - br leg big1
+  - br eye2 closed big
+  - br glasses2 big
+  - br arm big 3
+  - bg leg small
+  - br glasses1 big
+  - Scroll slider
+  - br clouds small
+  - br mouth big2
+  - br mouth3 small
+  - br arm4 small
+  - br drops big1
+  - br eye1 closed big
+  - br weight3 small
+  - br arm1 small
+  - Star
+  - br mouth big1
+  - br weight1 small
+  - br weight2 small
+  - br arm big 1
+  - br glasses1 small
+  - br stopwatch small
+  - br eye2 open big
+  m_RenderDataMap: {}
+  m_Tag: End Question Atlas
+  m_IsVariant: 0

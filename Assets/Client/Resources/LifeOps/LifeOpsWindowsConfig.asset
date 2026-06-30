@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: badc4071d1336415da86b8276774e6ec, type: 3}
+  m_Name: LifeOpsWindowsConfig
+  m_EditorClassIdentifier: 
+  _windows:
+  - {fileID: 147009159789768164, guid: e1b72fbf7ae244406805a10b4494b6e3, type: 3}
+  - {fileID: 6022994455097609922, guid: 1558a9516105c4d688b2c6e0b387e5b1, type: 3}
+  - {fileID: 4031899171382674504, guid: 9d09141857af94a36b5b06278756da48, type: 3}
+  - {fileID: 1122648395721666281, guid: e95922a62793544cc80b21a3508c9dc7, type: 3}
+  - {fileID: 698049963435396766, guid: 1c46fb1de9ff4472da76e5983980084b, type: 3}
+  - {fileID: 4321438998329451347, guid: 9c6aedd4201e74926bc39ee265cf8ebf, type: 3}

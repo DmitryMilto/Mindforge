@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9964dc32381f424ca6ba0f80f09cf13e, type: 3}
+  m_Name: CrossPromoUrlSchemes
+  m_EditorClassIdentifier: 
+  AppSchemesData:
+    Ios:
+    - BundleId: com.severex.nonograms.griddlers.picross.puzzles
+      UrlScheme: nonograms
+      AppId: 1709281447392
+    - BundleId: com.severex.nonograms.griddlers.picross.puzzles
+      UrlScheme: nonograms
+      AppId: 1712044833526
+    - BundleId: com.severex.word.connect.association.puzzles
+      UrlScheme: severex-word-connect
+      AppId: 1714470149315
+    - BundleId: com.severex.trivia.quiz.brain.puzzle
+      UrlScheme: severex-trivia-blitz
+      AppId: 1714470424146
+    - BundleId: com.severex.trivia.spin
+      UrlScheme: severex-trivia-spin
+      AppId: 1718356388870
+    - BundleId: com.severex.block.blast.square.puzzle
+      UrlScheme: severex-pindoku-pixel
+      AppId: 1728288955084
+    - BundleId: com.severex.merge.tank.war.machines
+      UrlScheme: severex-merge-tanks
+      AppId: 1759163885817
+    - BundleId: com.severex.hexa.word.connect.search.association.puzzle
+      UrlScheme: severex-hexa-words
+      AppId: 1760516254480
+    Android:
+    - BundleId: com.severex.nonograms.griddlers.picross.puzzles
+      UrlScheme: nonograms
+      AppId: 1712044385262
+    - BundleId: com.severex.word.connect.puzzles.association
+      UrlScheme: severex-word-connect
+      AppId: 1712575209149
+    - BundleId: com.severex.trivia.quiz.brain.puzzle
+      UrlScheme: severex-trivia-blitz
+      AppId: 1712575734625
+    - BundleId: com.severex.quiz.trivia.riddles.puzzles
+      UrlScheme: severex-trivia-spin
+      AppId: 1716217192002
+    - BundleId: com.severex.puzzle.board.offline.game
+      UrlScheme: severex-play-offline
+      AppId: 1716975676234
+    - BundleId: com.severex.word.search.puzzle.crossword
+      UrlScheme: severex-word-search
+      AppId: 1717510290470
+    - BundleId: com.severex.wood.puzzle.sort.bottle.water.color
+      UrlScheme: severex-vivid-palette
+      AppId: 1722931055916
+    - BundleId: com.severex.coloring.puzzle.sudoku.logic.number
+      UrlScheme: severex-shikaku
+      AppId: 1724164968213
+    - BundleId: com.severex.block.blast.square.puzzle
+      UrlScheme: severex-pindoku-pixel
+      AppId: 1728290454686
+    - BundleId: com.severex.color.paint.block.puzzle.sort
+      UrlScheme: severex-pixel-swap
+      AppId: 1733904535541
+    - BundleId: com.severex.poker.solitaire.classic.cards
+      UrlScheme: severex-poker
+      AppId: 1738085280014
+    - BundleId: satisfying.puzzle.organize.games
+      UrlScheme: severex-satis
+      AppId: 1748596397762
+    - BundleId: com.severex.sort.bottle.water.color.puzzle
+      UrlScheme: severex-diamond-sort
+      AppId: 1752747211388
+    - BundleId: com.severex.hexa.word.connect.puzzle.search.association
+      UrlScheme: severex-hexa-words
+      AppId: 1755864915398
+    - BundleId: com.severex.merge.master.battle.tanks
+      UrlScheme: severex-merge-tanks
+      AppId: 1759163255413
+    CurrentAppSchemeDataIos:
+      BundleId: com.severex.trivia.quiz.brain.puzzle
+      UrlScheme: severex-trivia-blitz
+      AppId: 1714470424146
+    CurrentAppSchemeDataAndroid:
+      BundleId: com.severex.trivia.quiz.brain.puzzle
+      UrlScheme: severex-trivia-blitz
+      AppId: 1712575734625
